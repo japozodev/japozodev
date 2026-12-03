@@ -20,4 +20,8 @@ pozo@japozo:~$ git log --graph --oneline --decorate
 * 0000001 (tag: v1.0) init: cámaras, alarmas y racks en Desecom (León)
 ```
 
+<p align="center">
+  <a href="https://japozo.dev"><img src="assets/btop.svg" width="860" alt="btop con mis repos públicos: japozo.dev, PozApp, Gatinos, ColoniasFelinas y sudoku, y los lenguajes que usan."></a>
+</p>
+
 [japozo.dev](https://japozo.dev) · [LinkedIn](https://www.linkedin.com/in/joseantoniopozogonzalez/)
