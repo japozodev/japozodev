@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440" font-family="Hack, 'Hack Nerd Font', 'Fira Code', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="14" role="img" aria-labelledby="t">
-<title id="t">btop: japozo.dev (astro build · portfolio con cubo 3D), porra (php -S · porra de fútbol entre amigos), PozApp (pwa · menú, compra y tareas de casa), Gatinos (node app.js · colonias felinas (front)), ColoniasFelinas (java -jar · API Spring Boot (back)), sudoku (generador de sudokus). Lenguajes: PHP 22%, TypeScript 17%, JavaScript 16%, CSS 14%, Astro 14%, Java 8%.</title>
+<title id="t">btop: japozo.dev (astro build · portfolio con cubo 3D), porra (php -S · porra de fútbol entre amigos), PozApp (pwa · menú, compra y tareas de casa), Gatinos (node app.js · colonias felinas (front)), ColoniasFelinas (java -jar · API Spring Boot (back)), sudoku (sudoku jugable · solución única). Lenguajes: PHP 22%, TypeScript 17%, JavaScript 16%, CSS 14%, Astro 14%, Java 8%.</title>
 <defs>
 <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".18"/></pattern>
 <clipPath id="win"><rect x="2" y="2" width="856" height="436" rx="8"/></clipPath>
@@ -66,9 +66,9 @@
 <g class="in" style="animation-delay:0.70s">
 <text x="34.0" y="210" fill="#8c969b">9000</text>
 <text x="93.0" y="210" fill="#35bf5c">sudoku</text>
-<text x="244.8" y="210" fill="#e4e8e9">generador de sudokus</text>
+<text x="244.8" y="210" fill="#e4e8e9">sudoku jugable · solución única</text>
 <text x="699.5" y="210" fill="#3daee9">JS</text>
-<text x="826.0" y="210" text-anchor="end" fill="#fdbc4b">9</text>
+<text x="826.0" y="210" text-anchor="end" fill="#fdbc4b">12</text>
 </g>
 <rect x="20" y="254" width="503.8" height="168" rx="5" fill="none" stroke="#31373c"/>
 <rect x="30" y="246" width="56.1" height="16" fill="#181b1e"/>
@@ -228,7 +228,7 @@
 </g>
 <g class="in" style="animation-delay:0.46s">
 <text x="551.8" y="306" fill="#e4e8e9">commits</text>
-<text x="826.0" y="306" text-anchor="end" fill="#fdbc4b">102</text>
+<text x="826.0" y="306" text-anchor="end" fill="#fdbc4b">105</text>
 </g>
 <g class="in" style="animation-delay:0.52s">
 <text x="551.8" y="328" fill="#e4e8e9">lenguajes</text>
