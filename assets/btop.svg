@@ -61,7 +61,7 @@
 <text x="93.0" y="188" fill="#35bf5c">ColoniasFelinas</text>
 <text x="244.8" y="188" fill="#e4e8e9">java -jar · API Spring Boot (back)</text>
 <text x="699.5" y="188" fill="#3daee9">Java</text>
-<text x="826.0" y="188" text-anchor="end" fill="#fdbc4b">10</text>
+<text x="826.0" y="188" text-anchor="end" fill="#fdbc4b">12</text>
 </g>
 <g class="in" style="animation-delay:0.70s">
 <text x="34.0" y="210" fill="#8c969b">9000</text>
@@ -228,7 +228,7 @@
 </g>
 <g class="in" style="animation-delay:0.46s">
 <text x="551.8" y="306" fill="#e4e8e9">commits</text>
-<text x="826.0" y="306" text-anchor="end" fill="#fdbc4b">96</text>
+<text x="826.0" y="306" text-anchor="end" fill="#fdbc4b">98</text>
 </g>
 <g class="in" style="animation-delay:0.52s">
 <text x="551.8" y="328" fill="#e4e8e9">lenguajes</text>
